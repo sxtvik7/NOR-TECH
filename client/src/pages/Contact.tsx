@@ -308,6 +308,10 @@ export default function Contact() {
                                 type="number"
                                 placeholder="e.g., 20"
                                 value={field.value ?? ""}
+                                onChange={(e) => {
+                                  const val = e.target.value;
+                                  field.onChange(val === "" ? "" : val);
+                                }}
                                 data-testid="input-cars"
                               />
                             </FormControl>
